@@ -34,10 +34,10 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![syl](https://shields.io)
-![syldamga](https://shields.io)
-![sylsir](https://shields.io)
-![sylambar](https://shields.io)
+<img src="https://shields.io" alt="syl" />
+<img src="https://shields.io" alt="syldamga" />
+<img src="https://shields.io" alt="sylsir" />
+<img src="https://shields.io" alt="sylambar" />
 ---
 
 ## Open Source Ecosystem / Açık Kaynak Ekosistemi
