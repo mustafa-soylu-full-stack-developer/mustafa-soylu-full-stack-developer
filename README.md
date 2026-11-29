@@ -37,7 +37,7 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 ![syl](https://shields.io)
 ![syldamga](https://shields.io)
 ![sylsir](https://shields.io)
-
+![sylambar](https://shields.io)
 ---
 
 ## Open Source Ecosystem / Açık Kaynak Ekosistemi
