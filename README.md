@@ -18,7 +18,7 @@ open-source tools that serve humanity — without ads, without data collection, 
 agendas. Every project in this ecosystem is designed to work offline, be lightweight, and be
 accessible in multiple languages.
 
-**TR:** Ben bir Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarıyım. Reklamsız, veri
+**TR:** Ben bir Full-Stack Geliştiricisiyim . Reklamsız, veri
 toplamayan, gizli gündemsiz — yalnızca insanlık adına üretilmiş açık kaynak araçlar
 geliştirmeye tutkuyla bağlıyım. Bu ekosistemdeki her proje çevrimdışı çalışacak, hafif
 olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
