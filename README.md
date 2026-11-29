@@ -14,18 +14,18 @@
 ## About Me / Hakkımda
 
 **EN:** I am a Full-Stack Developer passionate about building
-open-source tools that serve humanity — without ads, without data collection, without hidden
+open-source tools that serve humanity  without ads, without data collection, without hidden
 agendas. Every project in this ecosystem is designed to work offline, be lightweight, and be
 accessible in multiple languages.
 
 **TR:** Ben bir Full-Stack Geliştiricisiyim . Reklamsız, veri
-toplamayan, gizli gündemsiz — yalnızca insanlık adına üretilmiş açık kaynak araçlar
+toplamayan, gizli gündemsiz  yalnızca insanlık adına üretilmiş açık kaynak araçlar
 geliştirmeye tutkuyla bağlıyım. Bu ekosistemdeki her proje çevrimdışı çalışacak, hafif
 olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -37,7 +37,7 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-##  Open Source Ecosystem / Açık Kaynak Ekosistemi
+## Open Source Ecosystem / Açık Kaynak Ekosistemi
 
 > All projects are built for humanity. No ads. No tracking. No data collection.
 > Tüm projeler insanlık için üretilmiştir. Reklam yok. Takip yok. Veri toplama yok.
@@ -60,7 +60,7 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-##  GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -72,14 +72,14 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-##  Philosophy / Felsefe
+## Philosophy / Felsefe
 
 > *"Technology should serve people, not exploit them."*
 > *"Teknoloji insanlara hizmet etmeli, onları sömürmemeli."*
 
 ---
 
-##  Contact / İletişim
+## Contact / İletişim
 
 [![GitHub](https://img.shields.io/badge/GitHub-mustafa-soylu-full-stack-developer-black?style=flat&logo=github)](https://github.com/mustafa-soylu-full-stack-developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
