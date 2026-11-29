@@ -13,7 +13,7 @@
 
 ## 🌍 About Me / Hakkımda
 
-**EN:** I am a Full-Stack Developer and AI Automation Architect passionate about building
+**EN:** I am a Full-Stack Developer passionate about building
 open-source tools that serve humanity — without ads, without data collection, without hidden
 agendas. Every project in this ecosystem is designed to work offline, be lightweight, and be
 accessible in multiple languages.
