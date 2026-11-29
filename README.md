@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👨‍💻 Mustafa SOYLU
+# Mustafa SOYLU
 
-### Full-Stack Developer · AI Automation Architect · Open Source Advocate
+### Full-Stack Developer · Open Source Advocate
 
 [![GitHub followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?label=Follow&style=social)](https://github.com/mustafa-soylu-full-stack-developer)
 [![Profile Views](https://komarev.com/ghpvc/?username=mustafa-soylu-full-stack-developer&color=blueviolet&style=flat)](https://github.com/mustafa-soylu-full-stack-developer)
