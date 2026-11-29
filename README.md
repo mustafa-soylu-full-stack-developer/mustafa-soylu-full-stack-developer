@@ -34,10 +34,11 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![syl](https://img.shields.io/badge/syl-4CAF50?style=flat&logo=git&logoColor=white)
+![syl](https://img.shields.io/badge/syl-4CAF50?style=flat&logo=gitea&logoColor=white)
 ![syldamga](https://img.shields.io/badge/syl-damga-FF9800?style=flat&logo=qrcode&logoColor=white&labelColor=2E7D32)
 ![sylsir](https://img.shields.io/badge/syl-sir-2196F3?style=flat&logo=keepassxc&logoColor=white&labelColor=2E7D32)
 ![sylambar](https://img.shields.io/badge/syl-ambar-9E9E9E?style=flat&logo=datagrip&logoColor=white&labelColor=2E7D32)
+
 
 
 
