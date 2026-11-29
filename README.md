@@ -37,7 +37,7 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 ![syl](https://img.shields.io/badge/syl-4CAF50?style=flat&logo=git&logoColor=white)
 ![syldamga](https://img.shields.io/badge/syldamga-FF9800?style=flat&logo=git&logoColor=white)
 ![sylsir](https://img.shields.io/badge/sylsir-2196F3?style=flat&logo=git&logoColor=white)
-![sylambar](https://img.shields.io/badge/sylambar-9E9E9E?style=flat&logo=git&logoColor=white)
+![sylambar](https://img.shields.io/badge/sylambar-9E9E9E?style=flat&logo=gitea&logoColor=white)
 
 
 
