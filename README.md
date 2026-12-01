@@ -26,7 +26,7 @@ My development focus is split into two specialized tracks:
 Grounded in digital ethics, everything I build is completely free, ad-free, and designed with uncompromising respect for user privacy.
 
 **TR:**
-1980 Yozgat-Çandır doğumluyum. 90'lı yılların sonundan bu yana internet ve yazılım dünyasının içindeyim. Sektörde kendi yazılım şirketlerimi yönetmenin yanı sıra, büyük ölçekli firmalarda da bilişim profesyoneli olarak uzun yıllar çalıştım. Bugün, profesyonel birikimimi dünyayı daha iyi bir yer haline getirmek için kullanıyor ve boş zamanlarımda insanlık adına fayda yaratacak açık kaynaklı projeler inşa ediyorum.
+1980 Yozgat-Çandır doğumluyum. 90'lı yılların sonundan bu yana internet ve yazılım dünyasının içindeyim. Sektörde kendi yazılım şirketlerimi yönetmenin yanı sıra, büyük ölçekli firmalarda da yazılım ve bilişim sektöründe profesyonel olarak uzun yıllar çalıştım. Bugün, profesyonel birikimimi dünyayı daha iyi bir yer haline getirmek için kullanıyor ve boş zamanlarımda insanlık adına fayda yaratacak açık kaynaklı projeler inşa ediyorum.
 
 Çalışmalarımı iki temel odak noktasında sürdürmekteyim:
 1. Geliştirici Araçları (syl Ekosistemi): Dil motoru, kriptografi (şifreleme), yerel veri depolama çözümleri ve görsel kimlik araçları.
