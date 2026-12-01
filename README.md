@@ -1,8 +1,8 @@
 <div align="center">
 
-#  Mustafa SOYLU
+# Mustafa SOYLU
 
-### Full-Stack Developer · AI Automation Architect · Open Source Advocate
+### Full-Stack Developer · AI Automation Architect · Open Source
 
 [![GitHub followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?label=Follow&style=social)](https://github.com/mustafa-soylu-full-stack-developer)
 [![Profile Views](https://komarev.com/ghpvc/?username=mustafa-soylu-full-stack-developer&color=blueviolet&style=flat)](https://github.com/mustafa-soylu-full-stack-developer)
@@ -11,21 +11,15 @@
 
 ---
 
-##  About Me / Hakkımda
+## About Me
 
-**EN:** I am a Full-Stack Developer and AI Automation Architect passionate about building
-open-source tools that serve humanity  without ads, without data collection, without hidden
-agendas. Every project in this ecosystem is designed to work offline, be lightweight, and be
-accessible in multiple languages.
+**EN:** Full-Stack Developer and AI Automation Architect building open-source tools for humanity — no ads, no data collection, no hidden agenda. Every project works offline, stays lightweight, and supports multiple languages.
 
-**TR:** Ben bir Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarıyım. Reklamsız, veri
-toplamayan, gizli gündemsiz  yalnızca insanlık adına üretilmiş açık kaynak araçlar
-geliştirmeye tutkuyla bağlıyım. Bu ekosistemdeki her proje çevrimdışı çalışacak, hafif
-olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
+**TR:** Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarı. Reklamsız, veri toplamayan, insanlık adına üretilmiş açık kaynak araçlar geliştiriyorum.
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -37,30 +31,29 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-##  Open Source Ecosystem / Açık Kaynak Ekosistemi
+## Open Source Ecosystem
 
 > All projects are built for humanity. No ads. No tracking. No data collection.
-> Tüm projeler insanlık için üretilmiştir. Reklam yok. Takip yok. Veri toplama yok.
 
-| # | Project | Description (EN) | Açıklama (TR) | Source | Live |
-|---|---------|-----------------|---------------|--------|------|
-| 1 |  **[syl](https://github.com/mustafa-soylu-full-stack-developer/syl)** | Bilingual language engine with `.syl` / `.bezeme` processor | İkidilli dil motoru ve yerel çalışma ortamı | [Code](https://github.com/mustafa-soylu-full-stack-developer/syl) | — |
-| 2 |  **[syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga)** | Decorative PNG/QR & dHash camera visual identity prototype | Süslemeli PNG/QR ve dHash kamera eşleşme prototipi | [Code](https://github.com/mustafa-soylu-full-stack-developer/syldamga) | — |
-| 3 |  **[sylsir](https://github.com/mustafa-soylu-full-stack-developer/sylsir)** | Python AES-GCM encryption adapter & key management demos | Python AES-GCM şifreleme adaptörü ve anahtar yönetimi | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylsir) | — |
-| 4 |  **[sylambar](https://github.com/mustafa-soylu-full-stack-developer/sylambar)** | Zlib-compressed JSON local datastore (CRUD, thread-safe) | Zlib sıkıştırmalı JSON yerel veri deposu | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | — |
-| 5 |  **[afet-rehberi](https://github.com/mustafa-soylu-full-stack-developer/afet-rehberi)** | Static OLED offline disaster preparedness guide (10+ languages) | Statik OLED çevrimdışı afet hazırlık rehberi (10+ dil) | [Code](https://github.com/mustafa-soylu-full-stack-developer/afet-rehberi) | [ Live](https://mustafa-soylu-full-stack-developer.github.io/afet-rehberi) |
-| 6 |  **[sos](https://github.com/mustafa-soylu-full-stack-developer/sos)** | Emergency SOS signal system with speech synthesis (PWA) | Konuşma sentezli acil SOS sinyal sistemi (PWA) | [Code](https://github.com/mustafa-soylu-full-stack-developer/sos) | [ Live](https://mustafa-soylu-full-stack-developer.github.io/sos) |
-| 7 |  **[hayatta-kalma](https://github.com/mustafa-soylu-full-stack-developer/hayatta-kalma)** | Survival guide for forest, sea, cave & extreme conditions (PWA) | Orman, deniz, mağara ve ekstrem koşullar hayatta kalma rehberi (PWA) | [Code](https://github.com/mustafa-soylu-full-stack-developer/hayatta-kalma) | [ Live](https://mustafa-soylu-full-stack-developer.github.io/hayatta-kalma) |
+| # | Project | Description | Source | Live |
+|---|---------|-------------|--------|------|
+| 1 | **[syl](https://github.com/mustafa-soylu-full-stack-developer/syl)** | Bilingual language engine — `.syl` / `.bezeme` processor | [Code](https://github.com/mustafa-soylu-full-stack-developer/syl) | [Live](https://mustafa-soylu-full-stack-developer.github.io/syl/) |
+| 2 | **[syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga)** | Decorative PNG/QR visual identity & dHash camera matching | [Code](https://github.com/mustafa-soylu-full-stack-developer/syldamga) | [Live](https://mustafa-soylu-full-stack-developer.github.io/syldamga/) |
+| 3 | **[sylsir](https://github.com/mustafa-soylu-full-stack-developer/sylsir)** | Python AES-GCM encryption adapter & key management | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylsir) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylsir/) |
+| 4 | **[sylambar](https://github.com/mustafa-soylu-full-stack-developer/sylambar)** | Zlib-compressed JSON local datastore (CRUD, thread-safe) | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylambar/) |
+| 5 | **[disaster-guide](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide)** | Offline disaster preparedness guide — 10 languages, PWA | [Code](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) | [Live](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
+| 6 | **[sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal)** | Emergency SOS — morse audio, screen flash, speech, GPS (PWA) | [Code](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
+| 7 | **[survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide)** | Survival guide — forest, sea, cave, urban (PWA, 10 languages) | [Code](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) | [Live](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
 
 ---
 
-##  Supported Languages / Desteklenen Diller
+## Supported Languages
 
 🇬🇧 English · 🇹🇷 Türkçe · 🇸🇦 العربية · 🇪🇸 Español · 🇧🇷 Português · 🇷🇺 Русский · 🇨🇳 中文 · 🇩🇪 Deutsch · 🇫🇷 Français · 🇯🇵 日本語
 
 ---
 
-##  GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -72,14 +65,14 @@ olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
 ---
 
-##  Philosophy / Felsefe
+## Philosophy
 
 > *"Technology should serve people, not exploit them."*
 > *"Teknoloji insanlara hizmet etmeli, onları sömürmemeli."*
 
 ---
 
-##  Contact / İletişim
+## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-mustafa-soylu-full-stack-developer-black?style=flat&logo=github)](https://github.com/mustafa-soylu-full-stack-developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
