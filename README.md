@@ -14,12 +14,12 @@
 ##  About Me / Hakkımda
 
 **EN:** I am a Full-Stack Developer and AI Automation Architect passionate about building
-open-source tools that serve humanity — without ads, without data collection, without hidden
+open-source tools that serve humanity  without ads, without data collection, without hidden
 agendas. Every project in this ecosystem is designed to work offline, be lightweight, and be
 accessible in multiple languages.
 
 **TR:** Ben bir Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarıyım. Reklamsız, veri
-toplamayan, gizli gündemsiz — yalnızca insanlık adına üretilmiş açık kaynak araçlar
+toplamayan, gizli gündemsiz  yalnızca insanlık adına üretilmiş açık kaynak araçlar
 geliştirmeye tutkuyla bağlıyım. Bu ekosistemdeki her proje çevrimdışı çalışacak, hafif
 olacak ve çok dilde erişilebilir olacak şekilde tasarlanmıştır.
 
