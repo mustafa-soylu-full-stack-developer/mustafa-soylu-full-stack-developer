@@ -16,10 +16,10 @@
 ## About Me / Hakkımda
 
 **EN:**
-I build two types of open-source software: developer tools for the **syl ecosystem** (language engine, encryption, local datastore, visual identity) and **humanitarian apps** that work without internet — disaster guides, emergency SOS tools, and survival references in 10 languages. Everything I make is free, ad-free, and respects user privacy.
+I build two types of open-source software: developer tools for the **syl ecosystem** (language engine, encryption, local datastore, visual identity) and **humanitarian apps** that work without internet disaster guides, emergency SOS tools, and survival references in 10 languages. Everything I make is free, ad-free, and respects user privacy.
 
 **TR:**
-İki tür açık kaynak yazılım geliştiriyorum: **syl ekosistemi** için geliştirici araçları (dil motoru, şifreleme, yerel veri deposu, görsel kimlik) ve internetsiz çalışan **insanlık için uygulamalar** — 10 dilde afet rehberleri, acil SOS araçları ve hayatta kalma referansları. Ürettiğim her şey ücretsiz, reklamsız ve kullanıcı gizliliğine saygılıdır.
+İki tür açık kaynak yazılım geliştiriyorum: **syl ekosistemi** için geliştirici araçları (dil motoru, şifreleme, yerel veri deposu, görsel kimlik) ve internetsiz çalışan **insanlık için uygulamalar** 10 dilde afet rehberleri, acil SOS araçları ve hayatta kalma referansları. Ürettiğim her şey ücretsiz, reklamsız ve kullanıcı gizliliğine saygılıdır.
 
 ---
 
