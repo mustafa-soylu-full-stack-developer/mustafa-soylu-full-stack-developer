@@ -17,17 +17,22 @@
 
 **EN:**
 I was born in 1980 in the Çandır district of Yozgat, Turkey. My passion for internet and software technologies began in the late 1990s and has since shaped a deep, long-standing career in the IT industry. Throughout the years, I have founded and managed my own software enterprises and held key engineering roles within major tech corporations. Today, I channel this extensive industry experience into creating open-source software dedicated to the betterment of humanity during my personal time.
+
 My development focus is split into two specialized tracks:
+
 • Developer Tools for the syl Ecosystem: Engineering robust infrastructure, including language engines, encryption modules, local datastores, and visual identity tools.
+
 • Offline Humanitarian Applications: Building life-saving tools that function entirely without internet connectivity, such as disaster guides, emergency SOS systems, and survival references, fully localized into 10 languages.
 Grounded in digital ethics, everything I build is completely free, ad-free, and designed with uncompromising respect for user privacy.
 
 **TR:**
 1980 Yozgat-Çandır doğumluyum. 90'lı yılların sonundan bu yana internet ve yazılım dünyasının içindeyim. Sektörde kendi yazılım şirketlerimi yönetmenin yanı sıra, büyük ölçekli firmalarda da bilişim profesyoneli olarak uzun yıllar çalıştım. Bugün, profesyonel birikimimi dünyayı daha iyi bir yer haline getirmek için kullanıyor ve boş zamanlarımda insanlık adına fayda yaratacak açık kaynaklı projeler inşa ediyorum.
+
 Çalışmalarımı iki temel odak noktasında sürdürmekteyim:
 1. Geliştirici Araçları (syl Ekosistemi): Dil motoru, kriptografi (şifreleme), yerel veri depolama çözümleri ve görsel kimlik araçları.
-2. İnsani Yardım Teknolojileri (Çevrimdışı/Offline): İnternet bağlantısı gerektirmeyen, 10 dilde desteklenen afet rehberleri, acil durum SOS araçları ve hayatta kalma referansları.
-Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar ücretsizdir, reklam barındırmaz ve kullanıcı gizliliğini en üst düzeyde korur.
+2. İnsani Yardım Teknolojileri (Çevrimdışı/Offline): İnternet bağlantısı gerektirmeyen, 10 dilde desteklenen afet rehberleri, acil durum SOS araçları ve hayatta kalma referansları gibi vede halen devam ediyorum geliştirmeye ve yenilerini eklemeye.
+
+Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar tamamen ömür boyu ücretsizdir, reklam barındırmaz ve kullanıcı gizliliğini en üst düzeyde korur.
 
 ---
 
