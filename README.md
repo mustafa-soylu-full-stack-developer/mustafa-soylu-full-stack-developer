@@ -11,11 +11,11 @@
 
 ---
 
-## About Me
+## About / Hakkımda
 
-**EN:** Full-Stack Developer and AI Automation Architect building open-source tools for humanity — no ads, no data collection, no hidden agenda. Every project works offline, stays lightweight, and supports multiple languages.
+**EN:** I am a Full-Stack Developer and AI Automation Architect. I build two types of open-source software: developer tools under the **SYL** ecosystem, and free humanitarian tools for emergency situations. Everything is offline-first, ad-free, and built with no commercial intent — only for people.
 
-**TR:** Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarı. Reklamsız, veri toplamayan, insanlık adına üretilmiş açık kaynak araçlar geliştiriyorum.
+**TR:** Full-Stack Geliştirici ve Yapay Zeka Otomasyon Mimarıyım. İki tür açık kaynak yazılım geliştiriyorum: **SYL** ekosistemi altında geliştirici araçları ve acil durumlar için ücretsiz insanlık odaklı araçlar. Her şey çevrimdışı öncelikli, reklamsız ve yalnızca insanlar için.
 
 ---
 
@@ -25,29 +25,57 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
-## Open Source Ecosystem
+## Developer Tools — SYL Ecosystem
 
-> All projects are built for humanity. No ads. No tracking. No data collection.
+> Open-source programming language components and utilities.
+> Python · MIT · Offline · Zero external dependencies
 
-| # | Project | Description | Source | Live |
-|---|---------|-------------|--------|------|
-| 1 | **[syl](https://github.com/mustafa-soylu-full-stack-developer/syl)** | Bilingual language engine — `.syl` / `.bezeme` processor | [Code](https://github.com/mustafa-soylu-full-stack-developer/syl) | [Live](https://mustafa-soylu-full-stack-developer.github.io/syl/) |
-| 2 | **[syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga)** | Decorative PNG/QR visual identity & dHash camera matching | [Code](https://github.com/mustafa-soylu-full-stack-developer/syldamga) | [Live](https://mustafa-soylu-full-stack-developer.github.io/syldamga/) |
-| 3 | **[sylsir](https://github.com/mustafa-soylu-full-stack-developer/sylsir)** | Python AES-GCM encryption adapter & key management | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylsir) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylsir/) |
-| 4 | **[sylambar](https://github.com/mustafa-soylu-full-stack-developer/sylambar)** | Zlib-compressed JSON local datastore (CRUD, thread-safe) | [Code](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylambar/) |
-| 5 | **[disaster-guide](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide)** | Offline disaster preparedness guide — 10 languages, PWA | [Code](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) | [Live](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
-| 6 | **[sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal)** | Emergency SOS — morse audio, screen flash, speech, GPS (PWA) | [Code](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) | [Live](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
-| 7 | **[survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide)** | Survival guide — forest, sea, cave, urban (PWA, 10 languages) | [Code](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) | [Live](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
+| # | Project | Description | Live |
+|---|---------|-------------|------|
+| 1 | **[syl](https://github.com/mustafa-soylu-full-stack-developer/syl)** | Bilingual language engine — Turkish/English interpreter, `.syl` runtime, `.bezeme` CSS processor | [Site](https://mustafa-soylu-full-stack-developer.github.io/syl/) |
+| 2 | **[syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga)** | Visual identity engine — decorative PNG/QR stamps, dHash perceptual camera matching | [Site](https://mustafa-soylu-full-stack-developer.github.io/syldamga/) |
+| 3 | **[sylsir](https://github.com/mustafa-soylu-full-stack-developer/sylsir)** | Encryption toolkit — AES-256-GCM authenticated encryption, PBKDF2 key derivation | [Site](https://mustafa-soylu-full-stack-developer.github.io/sylsir/) |
+| 4 | **[sylambar](https://github.com/mustafa-soylu-full-stack-developer/sylambar)** | Local datastore — zlib-compressed JSON, full CRUD, thread-safe, atomic writes | [Site](https://mustafa-soylu-full-stack-developer.github.io/sylambar/) |
 
 ---
 
-## Supported Languages
+## Humanitarian Tools — Emergency & Survival
+
+> Free tools for people in danger. No ads. No data collection. No commercial interest.
+> Developed by Mustafa SOYLU for humanity.
+> Works offline · Installable on Android / iOS / PC · 10 Languages
+
+| # | Project | Description | Live |
+|---|---------|-------------|------|
+| 5 | **[disaster-guide](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide)** | Offline disaster preparedness — earthquake, flood, fire, CPR, first aid. Search, tools, checklist, alarm | [Site](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
+| 6 | **[sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal)** | Emergency SOS — morse audio, screen flash, speech synthesis, GPS location copy | [Site](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
+| 7 | **[survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide)** | Survival guide — forest, desert, sea, mountain, cave, urban, psychology, essential kit | [Site](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
+
+---
+
+## Humanitarian Principles / İnsanlık İlkeleri
+
+```
+✗  No ads              — Reklam yok
+✗  No data collection  — Veri toplanmaz
+✗  No commercial gain  — Maddi çıkar yok
+✓  Free forever        — Sonsuza dek ücretsiz
+✓  Works offline       — İnternetsiz çalışır
+✓  Open source         — Açık kaynak
+✓  For humanity        — İnsanlık adına
+```
+
+> *"Technology should serve people, not exploit them."*
+> *"Teknoloji insanlara hizmet etmeli, onları sömürmemeli."*
+
+---
+
+## Supported Languages / Desteklenen Diller
 
 🇬🇧 English · 🇹🇷 Türkçe · 🇸🇦 العربية · 🇪🇸 Español · 🇧🇷 Português · 🇷🇺 Русский · 🇨🇳 中文 · 🇩🇪 Deutsch · 🇫🇷 Français · 🇯🇵 日本語
 
@@ -65,24 +93,8 @@
 
 ---
 
-## Philosophy
-
-> *"Technology should serve people, not exploit them."*
-> *"Teknoloji insanlara hizmet etmeli, onları sömürmemeli."*
-
----
-
-## Contact
+## Contact / İletişim
 
 [![GitHub](https://img.shields.io/badge/GitHub-mustafa-soylu-full-stack-developer-black?style=flat&logo=github)](https://github.com/mustafa-soylu-full-stack-developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
 [![X](https://img.shields.io/badge/X-mustafasoylu-000000?style=flat&logo=x&logoColor=white)](https://x.com/mustafasoylu)
-
----
-
-<div align="center">
-
-**Keywords:** full-stack developer, AI automation, open source, PWA, offline apps,
-multilingual, emergency tools, survival guide, encryption, Python, JavaScript, humanity-first software
-
-</div>
