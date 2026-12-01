@@ -36,7 +36,7 @@ Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar tamamen 
 
 ---
 
-## Developer Tools — syl Ecosystem
+## Developer Tools Syl Ecosystem
 
 > An experimental open-source ecosystem built around the syl bilingual language engine.
 
