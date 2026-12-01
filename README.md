@@ -49,7 +49,7 @@ Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar tamamen 
 
 ---
 
-## Humanitarian Apps — Offline · 10 Languages · No Ads
+## Humanitarian Apps  Offline · 10 Languages · No Ads
 
 > Built for anyone, anywhere, without internet. Free forever.
 
