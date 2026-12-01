@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # Mustafa SOYLU
 
@@ -9,7 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
 [![X](https://img.shields.io/badge/X-mustafasoylu-000?style=flat&logo=x)](https://x.com/mustafasoylu)
 
-</div>
 
 ---
 
@@ -89,19 +88,17 @@ Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar tamamen 
 
 ## Supported Languages
 
-🇬🇧 English &nbsp;·&nbsp; 🇹🇷 Türkçe &nbsp;·&nbsp; 🇸🇦 العربية &nbsp;·&nbsp; 🇪🇸 Español &nbsp;·&nbsp; 🇧🇷 Português &nbsp;·&nbsp; 🇷🇺 Русский &nbsp;·&nbsp; 🇨🇳 中文 &nbsp;·&nbsp; 🇩🇪 Deutsch &nbsp;·&nbsp; 🇫🇷 Français &nbsp;·&nbsp; 🇯🇵 日本語
+English &nbsp;·&nbsp;  Türkçe &nbsp;·&nbsp;  العربية &nbsp;·&nbsp;  Español &nbsp;·&nbsp;  Português &nbsp;·&nbsp;  Русский &nbsp;·&nbsp;   &nbsp;·&nbsp;  Deutsch &nbsp;·&nbsp;  Français &nbsp;·&nbsp;
 
 ---
 
 ## GitHub Stats
 
-<div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mustafa-soylu-full-stack-developer&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffd400&icon_color=ffd400)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mustafa-soylu-full-stack-developer&layout=compact&theme=dark&hide_border=true&bg_color=000000)
 
-</div>
 
 ---
 
@@ -121,8 +118,21 @@ Dijital etiğe olan inancım gereği, geliştirdiğim tüm yazılımlar tamamen 
 
 ---
 
-<div align="center">
 
 *Built for humanity. Free forever.*
 
-</div>
+## Contribute
+
+This project is open to contributions — improvements, translations, corrections, and new ideas are welcome.
+
+**How it works:**
+
+1. Open a contribution proposal via GitHub Issues:
+   [Submit a proposal](https://github.com/mustafa-soylu-full-stack-developer/mustafa-soylu-full-stack-developer/issues/new?labels=contribution&title=%5BCONTRIBUTION%5D+&template=contribution.md&assignees=mustafa-soylu-full-stack-developer)
+2. Describe your idea clearly — what, why, and how
+3. We review and respond
+4. If approved, you can open a pull request
+
+All proposals are reviewed by **Mustafa SOYLU** before any changes go live.
+
+> This project is built for humanity. Quality and accuracy matter more than speed.
