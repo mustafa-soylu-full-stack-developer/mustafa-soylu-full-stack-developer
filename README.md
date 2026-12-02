@@ -1,6 +1,6 @@
 # Mustafa SOYLU
 
-**Full-Stack Developer · AI Automation Architect · Open Source**
+**Full-Stack Developer · Open Source**
 
 [![GitHub followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?label=Follow&style=social)](https://github.com/mustafa-soylu-full-stack-developer)
 [![Profile Views](https://komarev.com/ghpvc/?username=mustafa-soylu-full-stack-developer&color=blueviolet&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer)
@@ -21,7 +21,7 @@ I build two categories of open-source software:
 
 ---
 
-## Developer Tools — syl Ecosystem
+## Developer Tools Syl Ecosystem
 
 | Project | What it does | Live |
 |---------|-------------|------|
