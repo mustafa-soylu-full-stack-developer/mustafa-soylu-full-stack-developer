@@ -1,10 +1,12 @@
 # Mustafa SOYLU
-
-**Full-Stack Developer · Open Source**
+**Full-Stack Developer · Open Source · Humanitarian Software**
 
 [![GitHub followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?label=Follow&style=social)](https://github.com/mustafa-soylu-full-stack-developer)
 [![Profile Views](https://komarev.com/ghpvc/?username=mustafa-soylu-full-stack-developer&color=blueviolet&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3049--1217-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3049-1217)
+[![OSI Member](https://img.shields.io/badge/OSI-Member-0066CC?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://members.opensource.org/user/mustafa-soylu/)
+[![Academia](https://img.shields.io/badge/Academia.edu-Profile-41454A?style=flat-square)](https://independent.academia.edu/Mustafa_SOYLU)
+[![SourceForge](https://img.shields.io/badge/SourceForge-mustafa--soylu-orange?style=flat-square&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/mustafa-soylu/profile)
 [![X](https://img.shields.io/badge/X-mustafasoylu-000?style=flat-square&logo=x)](https://x.com/mustafasoylu)
 
 ---
@@ -21,12 +23,12 @@ I build two categories of open-source software:
 
 ---
 
-## Developer Tools Syl Ecosystem
+## Developer Tools — syl Ecosystem
 
 | Project | What it does | Live |
 |---------|-------------|------|
 | [syl](https://github.com/mustafa-soylu-full-stack-developer/syl) | Bilingual language engine. Processes `.syl` content files and `.bezeme` decoration files. Zero dependencies. | [Live](https://mustafa-soylu-full-stack-developer.github.io/syl/) |
-| [syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga) | Decorative QR/PNG visual identity. Canvas QR generator with kilim/Goktürk frames. dHash image matching. | [Live](https://mustafa-soylu-full-stack-developer.github.io/syldamga/) |
+| [syldamga](https://github.com/mustafa-soylu-full-stack-developer/syldamga) | Decorative QR/PNG visual identity. Canvas QR generator with kilim/Göktürk frames. dHash image matching. | [Live](https://mustafa-soylu-full-stack-developer.github.io/syldamga/) |
 | [sylsir](https://github.com/mustafa-soylu-full-stack-developer/sylsir) | AES-256-GCM encryption toolkit. Browser demo via Web Crypto API. PBKDF2 key derivation. | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylsir/) |
 | [sylambar](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | Zlib-compressed JSON local datastore. CRUD, thread-safe, atomic writes. Zero dependencies. | [Live](https://mustafa-soylu-full-stack-developer.github.io/sylambar/) |
 
@@ -34,11 +36,16 @@ I build two categories of open-source software:
 
 ## Humanitarian Apps
 
-| Project | What it does | Live |
-|---------|-------------|------|
-| [disaster-guide](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) | Offline disaster preparedness: earthquake, flood, fire, CPR, emergency kit. 10 languages. PWA. | [Live](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
-| [sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) | Emergency SOS: audio morse code, screen flash, speech synthesis, GPS, vibration. 10 languages. | [Live](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
-| [survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) | Survival reference: forest, desert, sea, mountain, cave, urban. 10 languages. PWA. | [Live](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
+| Project | What it does | Languages | Live |
+|---------|-------------|-----------|------|
+| [disaster-guide](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) | Offline disaster preparedness: earthquake, flood, fire, CPR, emergency kit. PWA. | 10 | [Live](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
+| [sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) | Emergency SOS: audio morse code, screen flash, speech synthesis, GPS, vibration. | 10 | [Live](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
+| [survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) | Survival reference: forest, desert, sea, mountain, cave, urban. PWA. | 10 | [Live](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
+
+All humanitarian apps are:
+- 100% free, no ads, no tracking, no data collection
+- Offline-first — work without internet after first load
+- Privacy by design — data stays on the user's device
 
 ---
 
@@ -50,6 +57,10 @@ I build two categories of open-source software:
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Web Crypto API](https://img.shields.io/badge/Web%20Crypto-AES--256--GCM-16a34a?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![syl](https://img.shields.io/badge/syl-language%20engine-6366f1?style=flat-square)
+![sylsir](https://img.shields.io/badge/sylsir-AES--256--GCM-dc2626?style=flat-square)
+![syldamga](https://img.shields.io/badge/syldamga-visual%20identity-0891b2?style=flat-square)
+![sylambar](https://img.shields.io/badge/sylambar-local%20datastore-16a34a?style=flat-square)
 
 **Specialties:** ERP/SaaS · AI-powered workflow automation · Finance & manufacturing systems · Offline-first PWA · Multilingual apps · Zero-dependency Python libraries
 
@@ -73,10 +84,26 @@ I build two categories of open-source software:
 
 ---
 
+## Academic & Open Source Profiles
+
+| Platform | Profile |
+|----------|---------|
+| ORCID | [0009-0007-3049-1217](https://orcid.org/0009-0007-3049-1217) |
+| Academia.edu | [independent.academia.edu/Mustafa_SOYLU](https://independent.academia.edu/Mustafa_SOYLU) |
+| OSI Member | [members.opensource.org/user/mustafa-soylu](https://members.opensource.org/user/mustafa-soylu/) |
+| SourceForge | [sourceforge.net/u/mustafa-soylu](https://sourceforge.net/u/mustafa-soylu/profile) |
+| GitHub | [mustafa-soylu-full-stack-developer](https://github.com/mustafa-soylu-full-stack-developer) |
+| X | [@mustafasoylu](https://x.com/mustafasoylu) |
+
+---
+
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-mustafa-soylu-full-stack-developer-black?style=flat-square&logo=github)](https://github.com/mustafa-soylu-full-stack-developer)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
+[![GitHub](https://img.shields.io/badge/GitHub-mustafa--soylu-black?style=flat-square&logo=github)](https://github.com/mustafa-soylu-full-stack-developer)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3049--1217-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3049-1217)
+[![Academia](https://img.shields.io/badge/Academia.edu-Profile-41454A?style=flat-square)](https://independent.academia.edu/Mustafa_SOYLU)
+[![SourceForge](https://img.shields.io/badge/SourceForge-mustafa--soylu-orange?style=flat-square&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/mustafa-soylu/profile)
+[![OSI](https://img.shields.io/badge/OSI-Member-0066CC?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://members.opensource.org/user/mustafa-soylu/)
 [![X](https://img.shields.io/badge/X-mustafasoylu-000?style=flat-square&logo=x)](https://x.com/mustafasoylu)
 
 ---
