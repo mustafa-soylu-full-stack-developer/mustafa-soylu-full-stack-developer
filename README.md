@@ -7,7 +7,6 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3049--1217-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3049-1217)
 [![OSI Member](https://img.shields.io/badge/OSI-Member-0066CC?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://members.opensource.org/user/mustafa-soylu/)
 [![Academia](https://img.shields.io/badge/Academia.edu-Profile-41454A?style=flat-square)](https://independent.academia.edu/Mustafa_SOYLU)
-[![SourceForge](https://img.shields.io/badge/SourceForge-mustafa--soylu-orange?style=flat-square&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/mustafa-soylu/profile)
 [![X](https://img.shields.io/badge/X-mustafasoylu-000?style=flat-square&logo=x)](https://x.com/mustafasoylu)
 
 ---
@@ -43,10 +42,7 @@ I build two categories of open-source software:
 | [sos-signal](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) | Emergency SOS: audio morse code, screen flash, speech synthesis, GPS, vibration. | 10 | [Live](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/) |
 | [survival-guide](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) | Survival reference: forest, desert, sea, mountain, cave, urban. PWA. | 10 | [Live](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/) |
 
-All humanitarian apps are:
-- 100% free, no ads, no tracking, no data collection
-- Offline-first — work without internet after first load
-- Privacy by design — data stays on the user's device
+All humanitarian apps are 100% free, no ads, no tracking, offline-first, privacy by design.
 
 ---
 
@@ -56,48 +52,39 @@ All humanitarian apps are:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![Web Crypto API](https://img.shields.io/badge/Web%20Crypto-AES--256--GCM-16a34a?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![syl](https://img.shields.io/badge/syl-language%20engine-6366f1?style=flat-square)
-![sylsir](https://img.shields.io/badge/sylsir-AES--256--GCM-dc2626?style=flat-square)
-![syldamga](https://img.shields.io/badge/syldamga-visual%20identity-0891b2?style=flat-square)
-![sylambar](https://img.shields.io/badge/sylambar-local%20datastore-16a34a?style=flat-square)
+![Web Crypto API](https://img.shields.io/badge/Web%20Crypto-AES--256--GCM-16a34a?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Specialties:** ERP/SaaS · AI-powered workflow automation · Finance & manufacturing systems · Offline-first PWA · Multilingual apps · Zero-dependency Python libraries
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mustafa-soylu-full-stack-developer&theme=dark&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=F97316&currStreakLabel=58A6FF&sideNums=58A6FF&currStreakNum=58A6FF&dates=8B949E)](https://github.com/mustafa-soylu-full-stack-developer)
 
-<br>
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api?username=mustafa-soylu-full-stack-developer&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true&include_all_commits=true" alt="GitHub Stats" height="165"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafa-soylu-full-stack-developer&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8&exclude_repo=mustafa-soylu-full-stack-developer" alt="Top Languages" height="165"/>
+| Metric | Value |
+|--------|-------|
+| Repositories | [![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mustafa-soylu-full-stack-developer&query=$.public_repos&label=Public%20Repos&color=58A6FF&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer?tab=repositories) |
+| Followers | [![Followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?label=Followers&color=58A6FF&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer?tab=followers) |
+| disaster-guide stars | [![Stars](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/disaster-guide?color=EF4444&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) |
+| survival-guide stars | [![Stars](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/survival-guide?color=73E6A1&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer/survival-guide) |
+| sos-signal stars | [![Stars](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/sos-signal?color=FBBF24&style=flat-square)](https://github.com/mustafa-soylu-full-stack-developer/sos-signal) |
 
-<br><br>
+---
 
-<img src="https://github-profile-trophy.vercel.app/?username=mustafa-soylu-full-stack-developer&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies"/>
+## Humanitarian Projects
 
-<br><br>
+<div align="center">
 
-<a href="https://github.com/mustafa-soylu-full-stack-developer/disaster-guide">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafa-soylu-full-stack-developer&repo=disaster-guide&theme=dark&hide_border=true&bg_color=0D1117&title_color=EF4444&icon_color=EF4444&text_color=C9D1D9" height="120"/>
-</a>
-<a href="https://github.com/mustafa-soylu-full-stack-developer/survival-guide">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafa-soylu-full-stack-developer&repo=survival-guide&theme=dark&hide_border=true&bg_color=0D1117&title_color=73E6A1&icon_color=73E6A1&text_color=C9D1D9" height="120"/>
-</a>
-<a href="https://github.com/mustafa-soylu-full-stack-developer/sos-signal">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafa-soylu-full-stack-developer&repo=sos-signal&theme=dark&hide_border=true&bg_color=0D1117&title_color=FBBF24&icon_color=FBBF24&text_color=C9D1D9" height="120"/>
-</a>
-
-<br><br>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mustafa-soylu-full-stack-developer&theme=github-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=58A6FF&area_color=1F6FEB&area=true)](https://github.com/mustafa-soylu-full-stack-developer)
+[![disaster-guide](https://img.shields.io/badge/disaster--guide-Offline%20PWA%20%7C%2010%20Languages-EF4444?style=for-the-badge&logo=github)](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/)
+[![survival-guide](https://img.shields.io/badge/survival--guide-Offline%20PWA%20%7C%2010%20Languages-73E6A1?style=for-the-badge&logo=github)](https://mustafa-soylu-full-stack-developer.github.io/survival-guide/)
+[![sos-signal](https://img.shields.io/badge/sos--signal-Emergency%20SOS%20%7C%2010%20Languages-FBBF24?style=for-the-badge&logo=github)](https://mustafa-soylu-full-stack-developer.github.io/sos-signal/)
 
 </div>
 
