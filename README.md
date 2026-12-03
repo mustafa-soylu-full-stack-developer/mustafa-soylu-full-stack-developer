@@ -142,6 +142,47 @@ All humanitarian apps are:
 </div>
 
 ---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+### 🔥 Contribution Streak
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mustafa-soylu-full-stack-developer&theme=dark&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=F97316&currStreakLabel=58A6FF&sideNums=58A6FF&currStreakNum=58A6FF&dates=8B949E)](https://github.com/mustafa-soylu-full-stack-developer)
+
+<br>
+
+### 📈 GitHub Activity
+
+<table>
+<tr>
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=mustafa-soylu-full-stack-developer&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true&include_all_commits=true" alt="Stats" width="100%"/>
+</td>
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafa-soylu-full-stack-developer&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Languages" width="100%"/>
+</td>
+</tr>
+</table>
+
+### 🏆 Achievements
+<img src="https://github-profile-trophy.vercel.app/?username=mustafa-soylu-full-stack-developer&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="Trophies"/>
+
+### 📌 Featured Projects
+
+<a href="https://github.com/mustafa-soylu-full-stack-developer/disaster-guide">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafa-soylu-full-stack-developer&repo=disaster-guide&theme=dark&hide_border=true&bg_color=0D1117&title_color=EF4444&icon_color=EF4444" width="48%"/>
+</a>
+<a href="https://github.com/mustafa-soylu-full-stack-developer/survival-guide">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafa-soylu-full-stack-developer&repo=survival-guide&theme=dark&hide_border=true&bg_color=0D1117&title_color=73E6A1&icon_color=73E6A1" width="48%"/>
+</a>
+
+### 📊 Contribution Timeline
+[![Activity](https://github-readme-activity-graph.vercel.app/graph?username=mustafa-soylu-full-stack-developer&theme=github-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=58A6FF&area_color=1F6FEB&area=true)](https://github.com/mustafa-soylu-full-stack-developer)
+
+</div>
+
+---
 ## Principles
 
 - No ads — ever, in any project
