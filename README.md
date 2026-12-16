@@ -18,15 +18,17 @@
 
 ## Kısaca
 
-1980 yılında Yozgat'ın Çandır ilçesinde doğdum. 2000'li yılların başından itibaren
+1980 yılında Yozgat'ın Çandır ilçesinde doğdu. 1999'lu yılların başından itibaren
 yazılım ve bilişim sektöründe çeşitli firmalarda ve kendi girişimlerimde projeler
-geliştiriyorum. E-ticaret, kurumsal yazılım, güvenlik sistemleri ve mobil uygulamalar
+geliştiriyor. E-ticaret, kurumsal yazılım, güvenlik sistemleri ve mobil uygulamalar
 bu yolculuğun birer durağı oldu.
 
-2008 yılında bir not defterine düştüğüm fikirler, zamanla gerçek bir programlama
+2002de de bir not defterine düştüğüm fikirler, zamanla gerçek bir programlama
 diline dönüştü. İlham kaynaklarım arasında Orhun Kitabeleri'nin matematiksel düzeni,
 Anadolu kilimlerinin gizli simetrik şifreleri ve eski Türkçenin sade sözdizimi var.
-Ortaya çıkan dili **SYL** *Soylu Yazılım Lisanı* adıyla geliştirmeye devam ediyorum.
+Ortaya çıkan dili **SYL** *Soylu Yazılım Lisanı* 2008 yılından bu tarafa  geliştirmeye 
+devam ediyor. ihtiyaca göre Syl yazılım dilini ve yardımcı programları "Kütuphaneleri"ni de 
+geliştirip çoğaltıyor.
 
 Hedef büyük ama sade: dil engeli olmadan kod yazmak, en hızlı ve en güvenli şekilde
 proje geliştirmek.
