@@ -23,12 +23,14 @@ yazılım ve bilişim sektöründe çeşitli firmalarda ve kendi girişimlerimde
 geliştiriyor. E-ticaret, kurumsal yazılım, güvenlik sistemleri ve mobil uygulamalar
 bu yolculuğun birer durağı oldu.
 
-SYL 2002 yılında bir not defterine düşen bir fikirle başladı, zamanla gerçek bir programlama
-diline dönüştü. İlham kaynaklarım arasında Orhun Kitabeleri'nin matematiksel düzeni,
-Anadolu kilimlerinin gizli simetrik şifreleri ve eski Türkçenin sade sözdizimi var.
-Ortaya çıkan dili **SYL** *Soylu Yazılım Lisanı* 2008 yılından bu tarafa  geliştirmeye 
-devam ediyor. ihtiyaca göre Syl yazılım dilini ve yardımcı programları "Kütuphaneleri"ni de 
-geliştirip çoğaltıyor.
+SYL programlama dili 2002 yılında bir not defterine düşen bir fikirle başladı, zamanla 
+gerçek bir programlama diline dönüştü. İlham kaynaklarım arasında Orhun Kitabeleri'nin 
+matematiksel düzeni, Anadolu kilimlerinin gizli simetrik şifreleri ve eski Türkçenin 
+sade sözdizimi var.Ortaya çıkan dili **SYL** *Soylu Yazılım Lisanı* 2008 yılından 
+bu tarafa  geliştirmeye devam ediyor. 
+
+ihtiyaca göre Syl yazılım dilini ve yardımcı programları "Kütuphaneleri"ni de 
+geliştirilip çoğaltılıyor.
 
 Hedef büyük ama sade: dil engeli olmadan kod yazmak, en hızlı ve en güvenli şekilde
 proje geliştirmek.
