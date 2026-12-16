@@ -51,8 +51,9 @@ proje geliştirmek.
 | [**SylGor**](https://github.com/mustafa-soylu-full-stack-developer/sylgor) | .syl → HTML5 görüntüleme motoru | [🌐](https://mustafa-soylu-full-stack-developer.github.io/sylgor/) |
 
 ## 🆘 İnsani Yardım Uygulamaları
+
 > *Bu programlardaki amaç zor durumalrda telefon çekmeyen alanalrda ne yapacağımızı bilmediğimzi anda bize bir hızır gibi yetişecek  bilgilerle doludur  internet gereksimi duymadna kulanabilen teelfona yuklenen programlardır.*
-> 
+
 | Proje | Açıklama | Site |
 |-------|----------|------|
 | [**Disaster Guide**](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide) | Afet rehberi · 6 dil · İnternetsiz | [🌐](https://mustafa-soylu-full-stack-developer.github.io/disaster-guide/) |
