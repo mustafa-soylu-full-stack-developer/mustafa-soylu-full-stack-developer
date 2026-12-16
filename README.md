@@ -26,7 +26,7 @@ bu yolculuğun birer durağı oldu.
 2008 yılında bir not defterine düştüğüm fikirler, zamanla gerçek bir programlama
 diline dönüştü. İlham kaynaklarım arasında Orhun Kitabeleri'nin matematiksel düzeni,
 Anadolu kilimlerinin gizli simetrik şifreleri ve eski Türkçenin sade sözdizimi var.
-Ortaya çıkan dili **SYL** — *Soylu Yazılım Lisanı* — adıyla geliştirmeye devam ediyorum.
+Ortaya çıkan dili **SYL** *Soylu Yazılım Lisanı* — adıyla geliştirmeye devam ediyorum.
 
 Hedef büyük ama sade: dil engeli olmadan kod yazmak, en hızlı ve en güvenli şekilde
 proje geliştirmek.
@@ -58,7 +58,7 @@ proje geliştirmek.
 
 ## SYL Hakkında
 
-**SYL** — Soylu Yazılım Lisanı.
+**SYL**  Soylu Yazılım Lisanı.
 
 İsmin içinde hem soyadım (SOYLU) var hem de bir vaad:
 *soylu* kelimesi Türkçede "asil, kaliteli, köklü" demek.
