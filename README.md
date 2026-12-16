@@ -10,6 +10,23 @@
 [![GitHub followers](https://img.shields.io/github/followers/mustafa-soylu-full-stack-developer?style=social)](https://github.com/mustafa-soylu-full-stack-developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20SOYLU-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-soylu-full-stack-developer/)
 [![X](https://img.shields.io/badge/X-mustafasoylu-black?logo=x)](https://x.com/mustafasoylu)
+
+---
+
+## ⭐ Destek
+
+SYL ekosistemi işinize yaradıysa, GitHub'da yıldız vermek projenin
+görünürlüğünü artırır ve geliştirmeyi hızlandırır.
+
+| Proje | Yıldız Ver |
+|-------|-----------|
+| SYL Dili | [![Star](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/syl?style=social)](https://github.com/mustafa-soylu-full-stack-developer/syl/stargazers) |
+| SylSir | [![Star](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/sylsir?style=social)](https://github.com/mustafa-soylu-full-stack-developer/sylsir/stargazers) |
+| Disaster Guide | [![Star](https://img.shields.io/github/stars/mustafa-soylu-full-stack-developer/disaster-guide?style=social)](https://github.com/mustafa-soylu-full-stack-developer/disaster-guide/stargazers) |
+
+Soru veya öneri için [SYL Discussions](https://github.com/mustafa-soylu-full-stack-developer/syl/discussions) kullanabilirsiniz.
+
+
 </div>
 
 ---
