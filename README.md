@@ -2,6 +2,7 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/mustafa-soylu-full-stack-developer/syl/main/logo.png"
      alt="SYL Programming Language" width="130" height="130">
+     
 
 # Mustafa SOYLU
 
